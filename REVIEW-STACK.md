@@ -6,10 +6,7 @@ Order:
 
 1. Native type, lint, test, and build gates.
 2. OpenGrep, Gitleaks, and Trivy blocking checks.
-3. Kodus local AI review, advisory.
-4. CodeRabbit CLI or Codex CLI, opt-in and advisory.
-5. Greptile only on request after all earlier checks pass.
-
-Greptile is manual-only to protect the monthly credit budget. Trigger it with `@greptileai` when needed.
+3. CodeRabbit hosted PR review, plus optional local CodeRabbit CLI or Codex review; all are advisory.
+4. Human review remains the merge decision for changes that require judgment.
 
 The weekly TruffleHog workflow is deliberately separate from normal pull-request checks.
